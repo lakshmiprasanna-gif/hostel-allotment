@@ -1,0 +1,5 @@
+{
+  "room": {"Single": 60000, "Double sharing": 45000, "Triple sharing": 35000},
+  "mess": {"Vegetarian": 30000, "Non-vegetarian": 36000},
+  "facility": {"Laundry": 6000, "Wi-Fi": 3000, "Study table": 1500}
+}

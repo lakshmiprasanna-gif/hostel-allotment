@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hostel allotment request</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><h1>Hostel allotment request</h1><p>All fields are required except facilities.</p></header>
+<main>
+<form id="hostelForm" action="submit.php" method="post" novalidate>
+  <fieldset><legend>Student details</legend>
+    <label>Full name <input type="text" name="name" id="name"></label>
+    <label>USN <input type="text" name="usn" id="usn"></label>
+    <label>Email <input type="email" name="email" id="email"></label>
+    <label>Phone <input type="tel" name="phone" id="phone" maxlength="10"></label>
+    <label>Password <input type="password" name="password" id="password"></label>
+    <label>Confirm password <input type="password" name="confirm" id="confirm"></label>
+    <label>Date of birth <input type="date" name="dob" id="dob"></label>
+    <label>Branch
+      <select name="branch" id="branch"><option value="">Select</option><option>CSE</option><option>ISE</option><option>ECE</option><option>EEE</option><option>Mechanical</option><option>Civil</option></select>
+    </label>
+    <div class="group" id="gender">Gender
+      <label><input type="radio" name="gender" value="Female"> Female</label>
+      <label><input type="radio" name="gender" value="Male"> Male</label>
+      <label><input type="radio" name="gender" value="Other"> Other</label>
+    </div>
+    <label class="wide">Home address <textarea name="address" id="address" rows="3"></textarea></label>
+  </fieldset>
+  <fieldset><legend>Guardian details</legend>
+    <label>Guardian name <input type="text" name="gname" id="gname"></label>
+    <label>Relation <input type="text" name="relation" id="relation"></label>
+    <label>Guardian phone <input type="tel" name="gphone" id="gphone" maxlength="10"></label>
+  </fieldset>
+  <fieldset><legend>Room and mess</legend>
+    <label>Room type <select name="room" id="room"><option value="">Select</option></select></label>
+    <label>Joining date <input type="date" name="joining" id="joining"></label>
+    <div class="group" id="mess">Mess preference</div>
+    <div class="group" id="facility">Facilities</div>
+    <p class="wide fee" aria-live="polite">Yearly fee: <strong id="total">₹0</strong></p>
+    <label class="wide check"><input type="checkbox" name="agree" id="agree" value="yes"> I agree to follow the hostel rules.</label>
+  </fieldset>
+  <button type="submit">Request allotment</button>
+</form>
+</main>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
